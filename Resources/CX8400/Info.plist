@@ -44,6 +44,22 @@
 				<key>Path</key>
 				<string>layout16.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, MacBook Air chain)</string>
+				<key>Id</key>
+				<integer>17</integer>
+				<key>Path</key>
+				<string>layout17.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, MacBook Air dynamics + 150 Hz high-pass)</string>
+				<key>Id</key>
+				<integer>18</integer>
+				<key>Path</key>
+				<string>layout18.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -78,6 +94,22 @@
 				<integer>16</integer>
 				<key>Path</key>
 				<string>Platforms16.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, MacBook Air chain)</string>
+				<key>Id</key>
+				<integer>17</integer>
+				<key>Path</key>
+				<string>Platforms17.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, MacBook Air dynamics + 150 Hz high-pass)</string>
+				<key>Id</key>
+				<integer>18</integer>
+				<key>Path</key>
+				<string>Platforms18.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>
