@@ -11274,6 +11274,60 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 			</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, layout 22 with new volume curve)</string>
+					<key>CodecID</key>
+					<integer>351346896</integer>
+					<key>ConfigData</key>
+					<data>AYccQAGHHRABhx4hAYcfAwGHDAIBlxwwAZcdEAGXHoEBlx8DAdccEAHXHQEB1x4XAdcfkQHXDAIBlwck</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>24</integer>
+					<key>WakeConfigData</key>
+					<data>AYcMAgHXDAIBlwck</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+			</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, layout 24 with fuller bass)</string>
+					<key>CodecID</key>
+					<integer>351346896</integer>
+					<key>ConfigData</key>
+					<data>AYccQAGHHRABhx4hAYcfAwGHDAIBlxwwAZcdEAGXHoEBlx8DAdccEAHXHQEB1x4XAdcfkQHXDAIBlwck</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>25</integer>
+					<key>WakeConfigData</key>
+					<data>AYcMAgHXDAIBlwck</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+			</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, layout 24 with volume-dependent bass)</string>
+					<key>CodecID</key>
+					<integer>351346896</integer>
+					<key>ConfigData</key>
+					<data>AYccQAGHHRABhx4hAYcfAwGHDAIBlxwwAZcdEAGXHoEBlx8DAdccEAHXHQEB1x4XAdcfkQHXDAIBlwck</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>26</integer>
+					<key>WakeConfigData</key>
+					<data>AYcMAgHXDAIBlwck</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+			</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
