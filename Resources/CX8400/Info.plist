@@ -124,6 +124,22 @@
 				<key>Path</key>
 				<string>layout26.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, balanced volume curve, less boxy)</string>
+				<key>Id</key>
+				<integer>28</integer>
+				<key>Path</key>
+				<string>layout28.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, warm, more bass at low and mid volume)</string>
+				<key>Id</key>
+				<integer>29</integer>
+				<key>Path</key>
+				<string>layout29.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -238,6 +254,22 @@
 				<integer>26</integer>
 				<key>Path</key>
 				<string>Platforms26.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, balanced volume curve, less boxy)</string>
+				<key>Id</key>
+				<integer>28</integer>
+				<key>Path</key>
+				<string>Platforms28.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, warm, more bass at low and mid volume)</string>
+				<key>Id</key>
+				<integer>29</integer>
+				<key>Path</key>
+				<string>Platforms29.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>

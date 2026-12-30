@@ -11328,6 +11328,42 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 			</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, balanced volume curve, less boxy)</string>
+					<key>CodecID</key>
+					<integer>351346896</integer>
+					<key>ConfigData</key>
+					<data>AYccQAGHHRABhx4hAYcfAwGHDAIBlxwwAZcdEAGXHoEBlx8DAdccEAHXHQEB1x4XAdcfkQHXDAIBlwck</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>28</integer>
+					<key>WakeConfigData</key>
+					<data>AYcMAgHXDAIBlwck</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+			</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Conexant CX11970 (CX8400) for Huawei MateBook 16 (Ryzen 7 5800H) by brkbrlz16 (speaker DSP, warm, more bass at low and mid volume)</string>
+					<key>CodecID</key>
+					<integer>351346896</integer>
+					<key>ConfigData</key>
+					<data>AYccQAGHHRABhx4hAYcfAwGHDAIBlxwwAZcdEAGXHoEBlx8DAdccEAHXHQEB1x4XAdcfkQHXDAIBlwck</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>29</integer>
+					<key>WakeConfigData</key>
+					<data>AYcMAgHXDAIBlwck</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+			</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
